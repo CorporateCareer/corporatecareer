@@ -93,19 +93,16 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/baker-tilly-netherlands-consultant-international-vat-advisory-2.html": {
-  "geldig_tot": "2027-01-07",
-  "op": "2026-11-29",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/baker-tilly-netherlands-consultant-international-vat-advisory-3.html": {
-  "geldig_tot": "2027-01-07",
-  "op": "2026-11-29",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/baker-tilly-netherlands-consultant-international-vat-advisory.html": {
-  "geldig_tot": "2027-01-07",
-  "op": "2026-11-29",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/baker-tilly-netherlands-consultant-public-advisory.html": {
   "geldig_tot": "2027-01-17",
@@ -272,6 +269,16 @@
   "op": "2026-10-12",
   "soort": "URL_DELETED"
  },
+ "https://corporatecareer.nl/vacatures/baker-tilly-netherlands-senior-accountmanager-interim-financials-2.html": {
+  "geldig_tot": "2027-02-28",
+  "op": "2026-11-30",
+  "soort": "URL_UPDATED"
+ },
+ "https://corporatecareer.nl/vacatures/baker-tilly-netherlands-senior-accountmanager-interim-financials.html": {
+  "geldig_tot": "2027-02-28",
+  "op": "2026-11-30",
+  "soort": "URL_UPDATED"
+ },
  "https://corporatecareer.nl/vacatures/baker-tilly-netherlands-senior-business-controller-advisory-bec.html": {
   "geldig_tot": "2027-01-07",
   "op": "2026-11-29",
@@ -435,14 +442,12 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/baker-tilly-netherlands-supervisor-audit-2.html": {
-  "geldig_tot": "2027-01-07",
-  "op": "2026-11-29",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/baker-tilly-netherlands-supervisor-audit-3.html": {
-  "geldig_tot": "2027-01-07",
-  "op": "2026-11-29",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/baker-tilly-netherlands-supervisor-audit-4.html": {
   "geldig_tot": "2027-01-07",
@@ -469,9 +474,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/baker-tilly-netherlands-supervisor-audit.html": {
-  "geldig_tot": "2027-01-07",
-  "op": "2026-11-29",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/baker-tilly-netherlands-tax-manager-real-estate.html": {
   "geldig_tot": "2027-01-07",
@@ -479,9 +483,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/baker-tilly-netherlands-werkstudent-audit.html": {
-  "geldig_tot": "2027-01-07",
-  "op": "2026-11-29",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/baker-tilly-netherlands-werkstudent-mkb-accountancy.html": {
   "geldig_tot": "2027-01-10",
@@ -499,9 +502,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/baker-tilly-netherlands-werkstudent-tax-advisory-4.html": {
-  "geldig_tot": "2027-01-07",
-  "op": "2026-11-29",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/baker-tilly-netherlands-werkstudent-tax-advisory.html": {
   "op": "2026-11-16",
@@ -526,7 +528,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/barclays-banking-off-cycle-internship-programme-2027-amsterdam.html": {
-  "op": "2026-09-28",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-06",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/barclays-europe-issuing-sales-analyst.html": {
@@ -538,9 +541,8 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/barclays-payments-cash-management-origination.html": {
-  "geldig_tot": "2027-01-24",
-  "op": "2026-11-16",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/barentskrans-advocaat-medewerker-corporate-commercial-financial-litigation.html": {
   "geldig_tot": "2026-12-31",
@@ -553,7 +555,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/barentskrans-advocaat-stagiaire-commerciele-contracten.html": {
-  "op": "2026-09-28",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-06",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/barentskrans-advocaat-stagiaire-corporate-en-m-en-a.html": {
@@ -648,6 +651,16 @@
   "op": "2026-11-19",
   "soort": "URL_UPDATED"
  },
+ "https://corporatecareer.nl/vacatures/berenschot-adviseur-arbeidsmarkt-en-hr-transformatie.html": {
+  "geldig_tot": "2027-02-28",
+  "op": "2026-11-30",
+  "soort": "URL_UPDATED"
+ },
+ "https://corporatecareer.nl/vacatures/berenschot-adviseur-jeugd-postdoc.html": {
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
+  "soort": "URL_UPDATED"
+ },
  "https://corporatecareer.nl/vacatures/berenschot-adviseur-verandermanagement-en-leiderschapsontwikkeling.html": {
   "geldig_tot": "2027-01-03",
   "op": "2026-10-05",
@@ -664,9 +677,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/berenschot-consultant-warmtetransitie.html": {
-  "geldig_tot": "2026-12-31",
-  "op": "2026-11-19",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/berenschot-financieel-adviseur-zorg-en-sociaal-domein.html": {
   "op": "2026-10-26",
@@ -704,9 +716,8 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/berenschot-managing-consultant-business-intelligence-bi.html": {
-  "geldig_tot": "2026-12-31",
-  "op": "2026-11-19",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/berenschot-managing-consultant-crisismanagement.html": {
   "geldig_tot": "2026-12-31",
@@ -783,9 +794,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/berenschot-senior-adviseur-organisatie-en-inrichting-sociaal-domein.html": {
-  "geldig_tot": "2027-01-07",
-  "op": "2026-11-29",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/berenschot-senior-consultant-benchmarking-en-bedrijfsvoering.html": {
   "geldig_tot": "2027-01-07",
@@ -832,9 +842,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/berenschot-senior-managing-consultant-warmtetransitie.html": {
-  "geldig_tot": "2026-12-31",
-  "op": "2026-11-19",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/berenschot-senior-transformatieconsultant.html": {
   "geldig_tot": "2027-02-21",
@@ -870,14 +879,12 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/berenschot-stagiair-e-digitale-transformatie-publieke-innovatie.html": {
-  "geldig_tot": "2027-02-07",
-  "op": "2026-11-09",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/berenschot-stagiair-e-energie-en-leefomgeving.html": {
-  "geldig_tot": "2027-01-07",
-  "op": "2026-11-29",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/berenschot-stagiair-e-software-development-ai-bouw-aan-de-toekomst-van-consultancy.html": {
   "op": "2026-10-05",
@@ -1015,7 +1022,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/clifford-chance-senior-associate-restructuring-insolvency.html": {
-  "op": "2026-09-28",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-06",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/clifford-chance-student-trainee-antitrust-trade.html": {
@@ -1104,8 +1112,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/cms-advocaat-medewerker-corporate-m-a.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/cms-advocaat-medewerker-dispute-resolution.html": {
@@ -1149,18 +1157,18 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/cms-juridisch-medewerker-werkstudent-tax.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/cms-student-stage-bestuursrecht.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/cms-student-stage-commercial.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/cms-student-stage-construction-infrastructure-projects.html": {
@@ -1168,8 +1176,8 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/cms-student-stage-corporate-m-a.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/cms-student-stage-dispute-resolution.html": {
@@ -1190,13 +1198,13 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/cms-student-stage-ip-tmc.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/cms-student-stage-notariaat.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/cms-student-stage-real-estate-bouw-aanbestedingsrecht.html": {
@@ -1216,8 +1224,8 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/cms-student-stage-tax.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/conclusion-ai-architect.html": {
@@ -1225,7 +1233,8 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/conclusion-ai-solutions-engineer.html": {
-  "op": "2026-09-28",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-06",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/conclusion-business-consultant-duurzaamheid.html": {
@@ -1567,7 +1576,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/da-vinci-trading-graduate-quant.html": {
-  "op": "2026-09-28",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-06",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/da-vinci-trading-graduate-trader.html": {
@@ -1576,8 +1586,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/da-vinci-trading-graduate-trading-risk-analyst.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/da-vinci-trading-low-latency-engineer.html": {
@@ -1643,9 +1653,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/dentons-advocaat-stagiair-eu-competition-public-procurement.html": {
-  "geldig_tot": "2027-02-21",
-  "op": "2026-11-23",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/dentons-advocaat-stagiair-open-sollicitatie.html": {
   "geldig_tot": "2026-12-31",
@@ -1658,7 +1667,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/dentons-advocaat-stagiair-real-estate.html": {
-  "op": "2026-09-28",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-06",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/dentons-associate-indirect-tax.html": {
@@ -1847,8 +1857,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/eraneos-manager-it-strategy-advisory-m-v-x.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/eraneos-senior-consultant-agile-transformation.html": {
@@ -1880,8 +1890,8 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/eraneos-senior-consultant-digital-resilience-m-v-x.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/eraneos-senior-consultant-it-risk-management-m-v-x.html": {
@@ -1922,6 +1932,11 @@
  "https://corporatecareer.nl/vacatures/eraneos-senior-data-engineer-azure.html": {
   "geldig_tot": "2026-12-31",
   "op": "2026-11-19",
+  "soort": "URL_UPDATED"
+ },
+ "https://corporatecareer.nl/vacatures/eraneos-senior-enterprise-architect-m-v-x.html": {
+  "geldig_tot": "2027-02-28",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/eraneos-senior-manager-ai-transformation-m-v-x.html": {
@@ -1996,6 +2011,11 @@
   "op": "2026-11-29",
   "soort": "URL_UPDATED"
  },
+ "https://corporatecareer.nl/vacatures/ey-netherlands-business-tax-compliance-senior-consultant-eindhoven-maastricht.html": {
+  "geldig_tot": "2027-02-28",
+  "op": "2026-11-30",
+  "soort": "URL_UPDATED"
+ },
  "https://corporatecareer.nl/vacatures/ey-netherlands-business-tax-compliance-senior-consultant-eindhoven.html": {
   "geldig_tot": "2027-01-07",
   "op": "2026-11-29",
@@ -2027,7 +2047,13 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/ey-netherlands-business-tax-compliance-senior-consultant.html": {
-  "op": "2026-09-28",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-06",
+  "soort": "URL_UPDATED"
+ },
+ "https://corporatecareer.nl/vacatures/ey-netherlands-director-financial-crime-transformation-risk-consulting.html": {
+  "geldig_tot": "2027-02-28",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/ey-netherlands-director-global-business-services-transformation-advisory.html": {
@@ -2068,6 +2094,11 @@
   "op": "2026-11-29",
   "soort": "URL_UPDATED"
  },
+ "https://corporatecareer.nl/vacatures/ey-netherlands-manager-financial-crime-compliance-risk-consulting.html": {
+  "geldig_tot": "2027-02-28",
+  "op": "2026-11-30",
+  "soort": "URL_UPDATED"
+ },
  "https://corporatecareer.nl/vacatures/ey-netherlands-manager-financial-reporting-ifrs-finance-transformation.html": {
   "op": "2026-10-12",
   "soort": "URL_DELETED"
@@ -2088,12 +2119,12 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/ey-netherlands-manager-risk-consulting-publiek.html": {
-  "geldig_tot": "2027-01-31",
-  "op": "2026-11-02",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/ey-netherlands-manager-risk-technology-technology-consulting.html": {
-  "op": "2026-09-28",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-06",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/ey-netherlands-manager-tax-advisory-arnhem.html": {
@@ -2180,6 +2211,11 @@
   "op": "2026-11-29",
   "soort": "URL_UPDATED"
  },
+ "https://corporatecareer.nl/vacatures/ey-netherlands-senior-consultant-actuarieel-schade-risk-consulting.html": {
+  "geldig_tot": "2027-02-28",
+  "op": "2026-11-30",
+  "soort": "URL_UPDATED"
+ },
  "https://corporatecareer.nl/vacatures/ey-netherlands-senior-consultant-business-planning-reporting-analytics-finance-business-consulting.html": {
   "geldig_tot": "2027-02-21",
   "op": "2026-11-23",
@@ -2233,12 +2269,23 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/ey-netherlands-senior-consultant-finance-transformation-global-business-services-shared-service-centers.html": {
-  "op": "2026-11-02",
-  "soort": "URL_DELETED"
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
+  "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/ey-netherlands-senior-consultant-finance.html": {
   "geldig_tot": "2027-01-07",
   "op": "2026-11-29",
+  "soort": "URL_UPDATED"
+ },
+ "https://corporatecareer.nl/vacatures/ey-netherlands-senior-consultant-financial-crime-compliance-risk-consulting.html": {
+  "geldig_tot": "2027-02-28",
+  "op": "2026-11-30",
+  "soort": "URL_UPDATED"
+ },
+ "https://corporatecareer.nl/vacatures/ey-netherlands-senior-consultant-financial-crime-transformation-risk-consulting.html": {
+  "geldig_tot": "2027-02-28",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/ey-netherlands-senior-consultant-financial-risk-management-non-life-risk-consulting.html": {
@@ -2257,9 +2304,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/ey-netherlands-senior-consultant-financial-risk-management.html": {
-  "geldig_tot": "2027-01-07",
-  "op": "2026-11-29",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/ey-netherlands-senior-consultant-forward-deployed-engineer-finance-data-en-agentic-ai.html": {
   "geldig_tot": "2027-01-24",
@@ -2295,9 +2341,8 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/ey-netherlands-senior-consultant-risk-consulting-internal-control.html": {
-  "geldig_tot": "2027-01-31",
-  "op": "2026-11-02",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/ey-netherlands-senior-consultant-risk-consulting-publiek.html": {
   "geldig_tot": "2027-01-31",
@@ -2344,9 +2389,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/ey-netherlands-senior-manager-agentic-finance-operations.html": {
-  "geldig_tot": "2027-01-07",
-  "op": "2026-11-29",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/ey-netherlands-senior-manager-ai-led-finance-operations-finops-transformation.html": {
   "geldig_tot": "2027-02-21",
@@ -2412,9 +2456,8 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/ey-netherlands-senior-manager-risk-consulting.html": {
-  "geldig_tot": "2027-01-31",
-  "op": "2026-11-02",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/ey-netherlands-senior-manager-transaction-tax-advisory.html": {
   "geldig_tot": "2027-01-07",
@@ -2446,7 +2489,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/ey-netherlands-tax-accounting-risk-advisory-senior-consultant-tax-accounting-rotterdam.html": {
-  "op": "2026-09-28",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-06",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/ey-netherlands-tax-accounting-risk-advisory-services-pillar-two-global-minimum-tax-amsterdam.html": {
@@ -2558,6 +2602,11 @@
  "https://corporatecareer.nl/vacatures/flow-traders-phd-graduate-quantitative-researcher.html": {
   "geldig_tot": "2027-01-10",
   "op": "2026-10-12",
+  "soort": "URL_UPDATED"
+ },
+ "https://corporatecareer.nl/vacatures/flow-traders-product-controller.html": {
+  "geldig_tot": "2027-02-28",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/flow-traders-senior-market-risk-manager.html": {
@@ -2674,14 +2723,12 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/hogan-lovells-advocaat-medewerker-octrooirecht.html": {
-  "geldig_tot": "2026-12-31",
-  "op": "2026-11-19",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/hogan-lovells-advocaat-stagiair-e-octrooirecht.html": {
-  "geldig_tot": "2026-12-31",
-  "op": "2026-11-19",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/hogan-lovells-startende-advocaat-stagiair-e-employment.html": {
   "op": "2026-10-12",
@@ -2693,9 +2740,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/hogan-lovells-student-stagiair-e.html": {
-  "geldig_tot": "2027-01-07",
-  "op": "2026-11-26",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/hogan-lovells-werkstudent-banking-finance.html": {
   "geldig_tot": "2027-01-07",
@@ -2721,9 +2767,8 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/hogan-lovells-werkstudent-litigation.html": {
-  "geldig_tot": "2027-01-10",
-  "op": "2026-10-12",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/hogan-lovells-werkstudent-notariaat.html": {
   "op": "2026-10-12",
@@ -2752,6 +2797,11 @@
   "op": "2026-10-26",
   "soort": "URL_DELETED"
  },
+ "https://corporatecareer.nl/vacatures/holla-advocaat-stagiair-aansprakelijkheids-en-verzekeringsrecht.html": {
+  "geldig_tot": "2027-02-28",
+  "op": "2026-11-30",
+  "soort": "URL_UPDATED"
+ },
  "https://corporatecareer.nl/vacatures/holla-advocaat-stagiair-arbeidsrecht.html": {
   "op": "2026-10-05",
   "soort": "URL_DELETED"
@@ -2777,9 +2827,8 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/holla-senior-advocaat-commercial-litigation.html": {
-  "geldig_tot": "2027-02-21",
-  "op": "2026-11-23",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/holla-senior-advocaat-corporate-litigation.html": {
   "geldig_tot": "2026-12-31",
@@ -2799,9 +2848,8 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/houthoff-advocaat-medewerker-financial-regulatory.html": {
-  "geldig_tot": "2027-01-24",
-  "op": "2026-10-26",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/houthoff-advocaat-senior-medewerker-financial-regulatory.html": {
   "geldig_tot": "2027-01-31",
@@ -2843,9 +2891,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/houthoff-student-stagiaire-studerend-juridisch-medewerker-real-estate-public-law.html": {
-  "geldig_tot": "2027-02-21",
-  "op": "2026-11-23",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/houthoff-studerend-juridisch-medewerker-amsterdam.html": {
   "geldig_tot": "2027-01-07",
@@ -2872,27 +2919,32 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/hvg-law-advocaat-medewerker.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/hvg-law-advocaat-stagiair-e.html": {
   "op": "2026-10-12",
   "soort": "URL_DELETED"
  },
+ "https://corporatecareer.nl/vacatures/hvg-law-arbeidsrecht.html": {
+  "geldig_tot": "2027-02-28",
+  "op": "2026-11-30",
+  "soort": "URL_UPDATED"
+ },
  "https://corporatecareer.nl/vacatures/hvg-law-corporate-m-a-2.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/hvg-law-corporate-m-a-notariaat.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/hvg-law-corporate-m-a.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/hvg-law-legal-engineer.html": {
@@ -2900,8 +2952,8 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/hvg-law-ondernemingsrecht.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/hvg-law-real-estate-ervaren-kandidaat-notaris.html": {
@@ -2920,8 +2972,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/ig-h-consultant-enterprise-architecture.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/ig-h-consultant-financial-services.html": {
@@ -2954,9 +3006,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/ig-h-junior-business-analist-pensioenen-invaren.html": {
-  "geldig_tot": "2027-01-17",
-  "op": "2026-10-19",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/ig-h-junior-business-analist-pensioenen.html": {
   "op": "2026-11-23",
@@ -2980,16 +3031,16 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/ig-h-junior-consultant-financial-services.html": {
-  "geldig_tot": "2026-12-31",
-  "op": "2026-11-19",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/ig-h-junior-consultant-health.html": {
   "op": "2026-11-09",
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/ig-h-junior-consultant-it-strategie.html": {
-  "op": "2026-09-28",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-06",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/ig-h-junior-consultant-retail-products.html": {
@@ -3113,9 +3164,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/ig-h-sr-manager-insurance-business-consulting.html": {
-  "geldig_tot": "2026-12-31",
-  "op": "2026-11-20",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/ig-h-stage-ai-data.html": {
   "geldig_tot": "2026-12-31",
@@ -3201,9 +3251,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/imc-trading-senior-macro-analyst.html": {
-  "geldig_tot": "2026-12-31",
-  "op": "2026-11-20",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/imc-trading-trader-intern.html": {
   "geldig_tot": "2026-12-31",
@@ -3268,19 +3317,33 @@
   "op": "2026-11-20",
   "soort": "URL_UPDATED"
  },
+ "https://corporatecareer.nl/vacatures/linklaters-student-stagiair-e-banking.html": {
+  "geldig_tot": "2027-02-28",
+  "op": "2026-11-30",
+  "soort": "URL_UPDATED"
+ },
+ "https://corporatecareer.nl/vacatures/linklaters-student-stagiair-e-capital-markets.html": {
+  "geldig_tot": "2027-02-28",
+  "op": "2026-11-30",
+  "soort": "URL_UPDATED"
+ },
  "https://corporatecareer.nl/vacatures/linklaters-student-stagiair-e-cassatie.html": {
   "geldig_tot": "2027-01-07",
   "op": "2026-11-29",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/linklaters-student-stagiair-e-corporate-m-a.html": {
-  "geldig_tot": "2027-01-07",
-  "op": "2026-11-29",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/linklaters-student-stagiair-e-employment.html": {
   "op": "2026-11-09",
   "soort": "URL_DELETED"
+ },
+ "https://corporatecareer.nl/vacatures/linklaters-student-stagiair-e-financial-regulation-group.html": {
+  "geldig_tot": "2027-02-28",
+  "op": "2026-11-30",
+  "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/linklaters-student-stagiair-e-kantoorbreed.html": {
   "geldig_tot": "2027-01-07",
@@ -3366,9 +3429,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/loyens-loeff-professional-support-lawyer-tax-knowledge-centre.html": {
-  "geldig_tot": "2027-01-07",
-  "op": "2026-11-29",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/loyens-loeff-student-stage-notariaat.html": {
   "geldig_tot": "2026-12-31",
@@ -3386,7 +3448,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/loyens-loeff-tax-compliance-adviser-amsterdam-rotterdam.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/loyens-loeff-werkstudent-commercial-litigation-dispute-resolution.html": {
@@ -3400,15 +3463,18 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/loyens-loeff-werkstudent-tax-knowledge-centre.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/loyens-loeff-werkstudent-transfer-pricing-amsterdam.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/marktlink-debt-advisory-senior-associate.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/marktlink-international-workplace-coordinator.html": {
@@ -3420,27 +3486,33 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/marktlink-m-a-senior-associate-2.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/marktlink-m-a-senior-associate-3.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/marktlink-m-a-senior-associate-4.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/marktlink-m-a-senior-associate.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/marktlink-strategic-associate.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/marktlink-w-i-medior-senior-associate.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/mufg-bank-2027-mufg-6-month-amsterdam-internship-japanese-corporate-banking-division.html": {
@@ -3468,12 +3540,12 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/mufg-bank-analyst-client-business-support-jcbd-one-year-contract.html": {
-  "geldig_tot": "2027-02-07",
-  "op": "2026-11-09",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/mufg-bank-associate-aviation-finance-origination.html": {
-  "op": "2026-09-23",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/mufg-bank-avp-credit-officer-project-aviation-finance.html": {
@@ -3543,7 +3615,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/norton-rose-fulbright-advocaat-medewerker-litigation.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/norton-rose-fulbright-energy-lawyer.html": {
@@ -3581,12 +3654,13 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/nwb-bank-risk-manager-ivu.html": {
-  "op": "2026-09-28",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-06",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/nysingh-advocaat-medewerker-aansprakelijkheid-verzekering-schade.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/nysingh-advocaat-medewerker-arbeidsrecht.html": {
@@ -3595,13 +3669,13 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/nysingh-advocaat-medewerker-bestuurs-en-omgevingsrecht.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/nysingh-advocaat-medewerker-gezondheidsrecht.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/nysingh-advocaat-medewerker-ict-en-privacyrecht.html": {
@@ -3644,8 +3718,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/nysingh-compliance-officer.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/nysingh-ervaren-kandidaat-notaris-vastgoed.html": {
@@ -3664,8 +3738,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/nysingh-studentstage.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/nysingh-teamleider-legal-tech.html": {
@@ -3739,9 +3813,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/oliver-wyman-intern-consultant-2026.html": {
-  "geldig_tot": "2026-12-31",
-  "op": "2026-11-20",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/oliver-wyman-junior-client-advisor-corporate.html": {
   "geldig_tot": "2027-02-07",
@@ -3764,16 +3837,23 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/oliver-wyman-junior-consultant-gbm-m-v-x.html": {
-  "op": "2026-09-28",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-06",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/oliver-wyman-manager-innopay-payments-consulting-m-f-d-amsterdam.html": {
-  "op": "2026-09-23",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/oliver-wyman-meewerk-stage-fiduciary-m-v-x.html": {
   "op": "2026-10-26",
   "soort": "URL_DELETED"
+ },
+ "https://corporatecareer.nl/vacatures/oliver-wyman-meewerkstage-operations.html": {
+  "geldig_tot": "2027-02-28",
+  "op": "2026-11-30",
+  "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/oliver-wyman-oliver-wyman-2027-consultant-m-f-d-netherlands.html": {
   "geldig_tot": "2027-01-31",
@@ -3781,11 +3861,13 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/oliver-wyman-oliver-wyman-data-analytics-analyst-senior-analyst-amsterdam.html": {
-  "op": "2026-09-23",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/oliver-wyman-oliver-wyman-data-analytics-intern-analyst-amsterdam.html": {
-  "op": "2026-09-23",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/oliver-wyman-oliver-wyman-intern-consultant-2027-netherlands.html": {
@@ -3800,6 +3882,11 @@
  "https://corporatecareer.nl/vacatures/oliver-wyman-operational-risk-manager.html": {
   "op": "2026-10-26",
   "soort": "URL_DELETED"
+ },
+ "https://corporatecareer.nl/vacatures/oliver-wyman-operations-specialist-liability-finpro.html": {
+  "geldig_tot": "2027-02-28",
+  "op": "2026-11-30",
+  "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/oliver-wyman-teamlead-operations-m-v-x.html": {
   "op": "2026-10-19",
@@ -3816,8 +3903,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/pa-consulting-ai-to-accelerate-realisation-of-the-intelligent-enterprise-internship.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/pa-consulting-change-consultant.html": {
@@ -3828,6 +3915,11 @@
  "https://corporatecareer.nl/vacatures/pa-consulting-consultant-analyst-tot-principal-consultant-defensie-veiligheid.html": {
   "geldig_tot": "2026-12-31",
   "op": "2026-11-20",
+  "soort": "URL_UPDATED"
+ },
+ "https://corporatecareer.nl/vacatures/pa-consulting-consultant-defensie-veiligheid.html": {
+  "geldig_tot": "2027-02-28",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/pa-consulting-consulting-internship-ai-in-consumer-manufacturing.html": {
@@ -3871,8 +3963,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/pels-rijcken-advocaat-medewerker-privacyrecht.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/pels-rijcken-advocaat-stagiair-it-recht.html": {
@@ -3886,8 +3978,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/pels-rijcken-advocaat-stagiair-privacy-recht.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/pels-rijcken-hoofd-risk-and-compliance.html": {
@@ -4108,11 +4200,13 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/roland-berger-experienced-consultant-ai-data.html": {
-  "op": "2026-09-23",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/roland-berger-intern-q1-2027-start-date-january-february-or-march.html": {
-  "op": "2026-09-23",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/roland-berger-intern-q2-2027-start-date-april-may-or-june.html": {
@@ -4136,7 +4230,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/roland-berger-intern-q4-2027-start-date-october-november-or-december.html": {
-  "op": "2026-09-23",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/roland-berger-project-manager.html": {
@@ -4199,15 +4294,18 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/sia-associate-manager-energy-transport-2.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-associate-manager-energy-transport-3.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-associate-manager-energy-transport.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-consultant-change.html": {
@@ -4221,7 +4319,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-consultant-energy-industry.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-consultant-financial-services.html": {
@@ -4230,11 +4329,13 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-consultant-in-energy-industry.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-consultant-in-financial-services.html": {
-  "op": "2026-09-28",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-06",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-consultant-in-insurance-and-digital-insurance.html": {
@@ -4243,19 +4344,23 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-data-analytics-consultant-2.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-data-analytics-consultant.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-data-architect-2.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-data-architect.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-data-science-consultant.html": {
@@ -4274,7 +4379,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-junior-engineer.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-junior-forward-deployed-engineer-2.html": {
@@ -4328,27 +4434,33 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-senior-consultant-energy-and-industry-2.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-senior-consultant-energy-and-industry-3.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-senior-consultant-energy-and-industry.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-senior-consultant-energy-pricing-sourcing-2.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-senior-consultant-energy-pricing-sourcing.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-senior-consultant-energy-system-planning.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-senior-consultant-financial-performance-strategy.html": {
@@ -4382,7 +4494,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-senior-engineer.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-senior-forward-deployed-engineer-2.html": {
@@ -4431,11 +4544,13 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-vulnerability-patch-management-associate-manager.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/sia-vulnerability-patch-management-senior-consultant.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/simmons-en-simmons-advocaat-medewerker-financial-services.html": {
@@ -4469,7 +4584,8 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/stek-advocaat-medewerker-corporate-energy-5-tot-7-jaar-ervaring.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/stek-advocaat-medewerker-corporate-energy.html": {
@@ -4482,7 +4598,8 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/stek-advocaat-medewerker-regulatory-energierecht-omgevingsrecht.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/stek-advocaat-stagiaire-corporate-m-en-a.html": {
@@ -4500,7 +4617,8 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/stek-gevorderde-advocaat-stagiaire-of-beginnend-advocaat-medewerker-litigation.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/stek-student-stagiaire-banking-finance.html": {
@@ -4513,7 +4631,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/stek-student-stagiaire-corporate-m-a.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/stek-student-stagiaire-energy.html": {
@@ -4521,11 +4640,13 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/stek-student-stagiaire-litigation.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/stek-student-stagiaire-regulatory.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/stek-transactiemanager-paralegal-banking-finance.html": {
@@ -4533,11 +4654,13 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/stek-werkstudent-energy.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/stek-werkstudent-litigation.html": {
-  "op": "2026-09-24",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/stibbe-advocaat-banking-en-finance.html": {
@@ -4583,7 +4706,8 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/trip-advocaten-notarissen-advocaat-medewerker-vastgoed-en-civiel-bouwrecht.html": {
-  "op": "2026-09-28",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-06",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/trip-advocaten-notarissen-advocaat-stagiaires.html": {
@@ -4659,9 +4783,8 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/twynstra-gudde-innovatie-adviseur-medior.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-09",
-  "soort": "URL_UPDATED"
+  "op": "2026-11-30",
+  "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/twynstra-gudde-manager-projectbeheersing-vastgoed.html": {
   "geldig_tot": "2026-12-31",
@@ -4750,8 +4873,8 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/winston-taylor-associate-real-estate-construction.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/winston-taylor-compliance-associate.html": {
@@ -4799,28 +4922,28 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/winston-taylor-student-stagiair-e-competition-eu-trade.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/winston-taylor-student-stagiair-e-corporate-crime-compliance.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/winston-taylor-student-stagiair-e-disputes-investigations.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/winston-taylor-student-stagiair-e-employment.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/winston-taylor-student-stagiair-e-ip.html": {
-  "geldig_tot": "2026-12-24",
-  "op": "2026-11-12",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-12-03",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/xebia-ai-driven-software-development-consultant.html": {
@@ -4853,7 +4976,8 @@
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/xebia-architect-of-digital-transformation.html": {
-  "op": "2026-09-23",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/xebia-azure-architect.html": {
@@ -4894,7 +5018,8 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/xebia-principal-cloud-architect-ai-automation-engineer.html": {
-  "op": "2026-09-23",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  },
  "https://corporatecareer.nl/vacatures/xebia-product-analyst.html": {
@@ -4912,7 +5037,13 @@
   "soort": "URL_DELETED"
  },
  "https://corporatecareer.nl/vacatures/xebia-senior-data-scientist-mlops.html": {
-  "op": "2026-09-23",
+  "geldig_tot": "2027-01-14",
+  "op": "2026-11-30",
+  "soort": "URL_UPDATED"
+ },
+ "https://corporatecareer.nl/vacatures/xebia-software-search-engineer.html": {
+  "geldig_tot": "2027-02-28",
+  "op": "2026-11-30",
   "soort": "URL_UPDATED"
  }
 }
