@@ -800,21 +800,6 @@
 
   <!-- VACATURES:START -->
   <url>
-    <loc>https://corporatecareer.nl/vacatures/oliver-wyman-actuarial-services-manager-senior-manager.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://corporatecareer.nl/vacatures/hogan-lovells-student-stagiair-e.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://corporatecareer.nl/vacatures/linklaters-student-stagiair-e-arbitrage.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://corporatecareer.nl/vacatures/roland-berger-senior-consultant-project-manager-transaction-en-investo.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1050,11 +1035,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://corporatecareer.nl/vacatures/brinkhof-ervaren-medewerker-informatierecht-media-en-platforms.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://corporatecareer.nl/vacatures/buren-student-stagiair-e-advocatuur.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1216,6 +1196,11 @@
   </url>
   <url>
     <loc>https://corporatecareer.nl/vacatures/nautadutilh-advocaat-medewerker-financial-law.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://corporatecareer.nl/vacatures/norton-rose-fulbright-energy-lawyer.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1410,11 +1395,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://corporatecareer.nl/vacatures/ig-h-junior-ai-consultant.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://corporatecareer.nl/vacatures/ig-h-cloud-consultant-azure.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -1436,11 +1416,6 @@
   </url>
   <url>
     <loc>https://corporatecareer.nl/vacatures/conclusion-ervaren-project-manager.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://corporatecareer.nl/vacatures/conclusion-junior-data-consultant.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1476,11 +1451,6 @@
   </url>
   <url>
     <loc>https://corporatecareer.nl/vacatures/twynstra-gudde-adviseur-organisatieontwikkeling-in-het-waterdomein.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://corporatecareer.nl/vacatures/twynstra-gudde-adviseur-strategisch-proces-en-omgevingsmanagement.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1935,11 +1905,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://corporatecareer.nl/vacatures/conclusion-junior-data-developer.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://corporatecareer.nl/vacatures/conclusion-medior-business-consultant-digitale-strategie.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2075,11 +2040,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://corporatecareer.nl/vacatures/barentskrans-gevorderd-advocaat-stagiaire-beginnend-medewerker-eu-competition.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://corporatecareer.nl/vacatures/berenschot-senior-consultant-organisatieontwerp.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2176,11 +2136,6 @@
   </url>
   <url>
     <loc>https://corporatecareer.nl/vacatures/da-vinci-trading-graduate-trading-risk-analyst.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://corporatecareer.nl/vacatures/eraneos-manager-it-strategy-advisory-m-v-x.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2310,11 +2265,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://corporatecareer.nl/vacatures/winston-taylor-student-stagiair-e-disputes-investigations.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://corporatecareer.nl/vacatures/winston-taylor-student-stagiair-e-employment.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2326,11 +2276,6 @@
   </url>
   <url>
     <loc>https://corporatecareer.nl/vacatures/berenschot-senior-adviseur-assessment-en-ontwikkeling-psycholoog.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://corporatecareer.nl/vacatures/berenschot-senior-managing-consultant-samenwerking-in-het-openbaar-bestuur.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2400,21 +2345,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://corporatecareer.nl/vacatures/da-vinci-trading-trading-surveillance-analyst.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://corporatecareer.nl/vacatures/da-vinci-trading-trading-surveillance-analyst-2.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://corporatecareer.nl/vacatures/eraneos-data-ai-architect-m-v-x.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://corporatecareer.nl/vacatures/ig-h-senior-consultant-manager-health.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -2445,27 +2375,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://corporatecareer.nl/vacatures/loyens-loeff-junior-tax-compliance-adviser-amsterdam-rotterdam.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://corporatecareer.nl/vacatures/loyens-loeff-finance-tax-advice-meewerkstage-tax-compliance-rotterdam-amsterdam.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://corporatecareer.nl/vacatures/baker-tilly-netherlands-tax-manager-real-estate.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://corporatecareer.nl/vacatures/baker-tilly-netherlands-aankomend-tax-manager-nationaal.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://corporatecareer.nl/vacatures/baker-tilly-netherlands-senior-tax-consultant-real-estate.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2546,11 +2456,6 @@
   </url>
   <url>
     <loc>https://corporatecareer.nl/vacatures/baker-tilly-netherlands-senior-consultant-it-advisory.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://corporatecareer.nl/vacatures/baker-tilly-netherlands-manager-it-advisory.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2806,11 +2711,6 @@
   </url>
   <url>
     <loc>https://corporatecareer.nl/vacatures/marktlink-debt-advisory-senior-associate.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://corporatecareer.nl/vacatures/marktlink-w-i-medior-senior-associate.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3165,11 +3065,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://corporatecareer.nl/vacatures/ig-h-junior-consultant-it-strategie.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://corporatecareer.nl/vacatures/sia-consultant-in-financial-services.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -3220,17 +3115,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://corporatecareer.nl/vacatures/twynstra-gudde-medior-adviseur-strategisch-proces-en-omgevingsmanagement.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://corporatecareer.nl/vacatures/winston-taylor-associate-intellectual-property.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://corporatecareer.nl/vacatures/baker-tilly-netherlands-afstudeerstage-audit.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3256,11 +3141,6 @@
   </url>
   <url>
     <loc>https://corporatecareer.nl/vacatures/ey-parthenon-ey-parthenon-senior-consultant-people-strategy-and-m-a.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://corporatecareer.nl/vacatures/eraneos-senior-consultant-privacy-technology-regulation-m-v-x.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3385,11 +3265,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://corporatecareer.nl/vacatures/eraneos-senior-data-ai-architect-m-v-x.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://corporatecareer.nl/vacatures/eraneos-senior-consultant-data-strategy-m-v-x.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -3466,16 +3341,6 @@
   </url>
   <url>
     <loc>https://corporatecareer.nl/vacatures/ey-netherlands-senior-consultant-risk-consulting-publiek.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://corporatecareer.nl/vacatures/ey-netherlands-ervaren-consultant-risk-consulting-publiek.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://corporatecareer.nl/vacatures/flow-traders-business-analyst.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3580,17 +3445,12 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://corporatecareer.nl/vacatures/berenschot-onderzoeksstage-water-en-ruimte.html</loc>
+    <loc>https://corporatecareer.nl/vacatures/berenschot-meewerkstage-berenschot-cot-instituut-voor-veiligheids-en-crisismanagement.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://corporatecareer.nl/vacatures/berenschot-consultant-performance-en-reward.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://corporatecareer.nl/vacatures/eraneos-senior-manager-it-strategy-advisory-m-v-x.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3621,11 +3481,6 @@
   </url>
   <url>
     <loc>https://corporatecareer.nl/vacatures/ig-h-juridisch-beleidsadviseur-pensioen-pensioenuitvoering.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://corporatecareer.nl/vacatures/imc-trading-graduate-risk-analyst.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3875,11 +3730,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://corporatecareer.nl/vacatures/ig-h-adviseur-klantbeleving-dienstverlening-pensioen.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://corporatecareer.nl/vacatures/ig-h-senior-consultant-zorg-ict-ai.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -3990,11 +3840,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://corporatecareer.nl/vacatures/akd-advocaat-stagiair-bestuursrecht-omgevingsrecht.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://corporatecareer.nl/vacatures/barentskrans-advocaat-medewerker-vastgoed-en-duurzame-energie.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -4065,11 +3910,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://corporatecareer.nl/vacatures/houthoff-advocaat-corporate-crime-investigations.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://corporatecareer.nl/vacatures/ig-h-consultant-alii-an-ig-h-company.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -4081,6 +3921,56 @@
   </url>
   <url>
     <loc>https://corporatecareer.nl/vacatures/xebia-engagement-manager.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://corporatecareer.nl/vacatures/barentskrans-werkstudent-vastgoed.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://corporatecareer.nl/vacatures/conclusion-technical-lead.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://corporatecareer.nl/vacatures/crowe-foederer-junior-consultant-faas.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://corporatecareer.nl/vacatures/flow-traders-global-head-of-enterprise-operational-risk.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://corporatecareer.nl/vacatures/hvg-law-legal-tech-werkstudent.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://corporatecareer.nl/vacatures/ig-h-junior-consultant-transformatie.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://corporatecareer.nl/vacatures/oliver-wyman-junior-alm-consultant.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://corporatecareer.nl/vacatures/oliver-wyman-junior-pensioen-consultant.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://corporatecareer.nl/vacatures/sia-vie-data-science-ai-amsterdam.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://corporatecareer.nl/vacatures/twynstra-gudde-medior-adviseur-programmamanagement.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
